@@ -1,0 +1,80 @@
+h1{
+    font-size: 60px;
+    text-align: center;
+}
+#paper1{
+   height: 200px;
+   width: 200px;
+   border-radius:50%;
+}
+#rock1{
+   height:200px;
+   width: 200px;
+   border-radius:50%;
+}
+#scissors1{
+   height:200px;
+   width: 200px;
+   border-radius:50%;
+}
+.choice:hover{
+   background-color:black;
+   height: 220px;
+   width: 220px;
+   border-radius: 50%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.rock:hover{
+   background-color:black;
+   height: 220px;
+   width: 220px;
+   border-radius: 50%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.paper:hover{
+   background-color:black;
+   height: 220px;
+   width: 220px;
+   border-radius: 50%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.image{
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+    padding-bottom: 30px;
+}
+.calculations
+{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+    font-size: 20px;
+}
+#answer
+{
+    background-color: rgb(196, 136, 163);
+    border-radius: 10px;
+    color: #fff;;
+    height: 40px;
+    font-size: 30px;
+    display: inline;
+    text-align: center;
+}
+.result
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
